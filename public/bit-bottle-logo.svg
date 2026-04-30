@@ -1,0 +1,10 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" fill="none"/>
+  <g fill="#0d0d0d">
+    <text x="265" y="152" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="128" font-weight="700">B</text>
+    <path d="M223 72h23v44h12v31c0 18 16 39 16 66v55c0 14-11 25-25 25h-31c-14 0-25-11-25-25v-55c0-27 16-48 16-66v-31h14V72Zm6 57v21c0 23-15 43-15 64v51c0 4 3 7 7 7h24c4 0 7-3 7-7v-51c0-21-15-41-15-64v-21h-8Z"/>
+    <text x="320" y="257" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="16">BIT &amp; BOTTLE</text>
+    <path d="M100 292h58v5h-58zM482 292h58v5h-58z"/>
+    <text x="320" y="306" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="23" font-weight="500" letter-spacing="18">LIQUORS</text>
+  </g>
+</svg>
