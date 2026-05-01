@@ -1,13 +1,21 @@
 const jsonHeaders = { 'Content-Type': 'application/json' };
+const API_BASE = import.meta.env.VITE_API_BASE || '';
+
+function makeUrl(path) {
+  if (path.startsWith('http://') || path.startsWith('https://')) {
+    return path;
+  }
+  return `${API_BASE}${path}`;
+}
 
 export async function apiGet(path) {
-  const response = await fetch(path);
+  const response = await fetch(makeUrl(path));
   if (!response.ok) throw new Error('Request failed.');
   return response.json();
 }
 
 export async function apiSend(path, method, body, token) {
-  const response = await fetch(path, {
+  const response = await fetch(makeUrl(path), {
     method,
     headers: token ? { ...jsonHeaders, Authorization: `Bearer ${token}` } : jsonHeaders,
     body: JSON.stringify(body)
@@ -21,7 +29,7 @@ export async function apiSend(path, method, body, token) {
 export async function apiSendForm(path, formData, token) {
   const headers = {};
   if (token) headers.Authorization = `Bearer ${token}`;
-  const response = await fetch(path, {
+  const response = await fetch(makeUrl(path), {
     method: 'POST',
     headers,
     body: formData
