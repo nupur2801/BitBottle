@@ -6,9 +6,9 @@
   "scripts": {
     "dev": "concurrently \"npm run server\" \"npm run client\"",
     "server": "nodemon server/index.js",
-    "client": "vite --host 0.0.0.0",
+    "client": "vite --host 18.224.37.255",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0",
+    "preview": "vite preview --host 18.224.37.255",
     "seed": "node server/scripts/seedProducts.js",
     "dedupe-products": "node server/scripts/dedupeProducts.js",
     "images": "node server/scripts/fillProductImages.js",

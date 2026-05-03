@@ -44,7 +44,7 @@ app.get(/.*/, (_req, res) => {
 
 connectDb()
   .then(() => {
-    app.listen(port, () => console.log(`Server running on http://localhost:${port}`));
+    app.listen(port, '18.224.37.255', () => console.log(`Server running on http://18.224.37.255:${port}`));
   })
   .catch((error) => {
     console.error('Failed to start server:', error);
